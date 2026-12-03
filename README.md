@@ -6,7 +6,17 @@ CineMatch AI  is a movie discovery and recommendation platform built with React,
 
 The project is being developed to incorporate more personalized, AI-powered movie recommendations.
 
-## Live demo and screenshots
+## Project screenshots
+
+![CineMatch movie catalog with poster cards, ratings, and favourite buttons](docs/screenshots/movie-catalog.webp)
+
+| Trending this week | Film details |
+| --- | --- |
+| ![Weekly trending films ranked in a poster row](docs/screenshots/trending.webp) | ![Avengers: Doomsday with its synopsis, genres, and watchlist controls](docs/screenshots/film-details.webp) |
+| **Film stills and ratings** | **Member registration** |
+| ![Movie night controls, a strip of film stills, and a five-star rating form](docs/screenshots/stills-and-ratings.webp) | ![CineMatch account creation form beside a collage of film posters](docs/screenshots/registration.webp) |
+
+## Interactive demo
 
 [Open the interactive CineMatch demo](https://raw.githack.com/YASH101105/CineMatch-AI/gh-pages/index.html)
 
